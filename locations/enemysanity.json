@@ -89,7 +89,7 @@
                         "name": "Blade",
                         "item_count": 1,
                         "access_rules": [
-                            "$canCheckEnemies"
+                            "$canHighJump,$canCheckEnemies"
                         ]
                     },
                     {

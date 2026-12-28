@@ -553,7 +553,8 @@
                             {
                                 "name": "On Alcove",
                                 "access_rules": [
-                                    "$canJump"
+                                    "$canJump",
+									"mermanstatue"
                                 ],
                                 "visibility_rules": [
                                     "logic_equipment"

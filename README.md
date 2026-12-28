@@ -18,3 +18,9 @@ Check out PopTracker's documentation on packs [here](https://github.com/black-sl
 
 Still having trouble realizing your pack and looking for help or just want more information about everything PopTracker?  Check out the ['Unofficial' PopTracker Discord Server](https://discord.com/invite/gwThqMCPgK)!
 
+
+## AI Disclaimer
+
+Most of the code in this pack was hand-written by DorkmasterFlek, and my changes/additions are also hand-written. However, as of version 0.3.0, the pack will contain some AI assisted code, as the recent Enemysanity addition (credits to Macainian) was built with an AI agent.
+
+With that said, every addition from myself will still be made without AI assistance.

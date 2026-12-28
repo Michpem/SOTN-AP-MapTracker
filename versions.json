@@ -7,7 +7,7 @@
             "changelog": [
                 "Added enemysanity: a row of squares above the maps, one per area, listing the enemies found there",
                 "Added the 'Enemysanity Needs Faerie Scroll' setting",
-                "Enemy checks are auto-tracked and follow the randomizer's logic for each area"
+				"Added extra rule to 'Underground Caverns Ice Area - On Alcove' as it can be acquired with just Merman Statue"
             ]
         },
             {
